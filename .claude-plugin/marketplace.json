@@ -1,0 +1,5 @@
+{
+  "name": "claude-deep-space",
+  "owner": { "name": "21mcam" },
+  "plugins": [{ "name": "deep-space", "source": "./" }]
+}
