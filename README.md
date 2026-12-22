@@ -36,3 +36,7 @@ claude plugin install deep-space --marketplace 21mcam/claude-deep-space
 ```
 
 In the desktop app: click + next to the prompt box, then Plugins, then Add marketplace with `21mcam/claude-deep-space`, then Add plugin.
+
+## License
+
+[MIT](LICENSE). The exception is `hooks/make-colors.js` and `hooks/make-colors.d.ts`, a color helper that comes with Claude Code and is included unchanged. It isn't covered by this license.
